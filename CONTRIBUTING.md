@@ -5,7 +5,7 @@
 | Rol | Responsable | Alcance |
 |---|---|---|
 | Maintainer y owner | [@gmoivan](https://github.com/gmoivan) | Merge a `main`, ejecución de workflows, tags y releases, configuración del repositorio. |
-| Consumidor | [`flera`](https://github.com/gmoivan/flera), `apps/notas` | Fija URL y SHA-256 de cada asset que usa; decide cuándo adoptar un build nuevo. |
+| Consumidor | [`flera`](https://github.com/gmoivan/flera), `apps/gesella` | Fija URL y SHA-256 de cada asset que usa; decide cuándo adoptar un build nuevo. |
 
 El ownership de los archivos se declara en [`.github/CODEOWNERS`](.github/CODEOWNERS). Sólo el maintainer ejecuta workflows o crea tags y releases.
 
