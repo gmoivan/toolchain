@@ -1,6 +1,6 @@
 # flera-toolchain
 
-Repositorio de automatización de compilación y aprovisionamiento de dependencias binarias y SDKs versionados para Notas para OBS en [Flera](https://github.com/gmoivan/flera) (`apps/notas`).
+Repositorio de automatización de compilación y aprovisionamiento de dependencias binarias y SDKs versionados para Notas para OBS en [Flera](https://github.com/gmoivan/flera) (`apps/gesella`).
 
 ## Propósito
 
@@ -83,7 +83,7 @@ Los flujos consumidores deben fijar la acción mediante el SHA de commit complet
 
 ## Consumidor
 
-Flera descarga los activos públicos por URL de release, sin token, y verifica el SHA-256 fijado en `apps/notas/.github/workflows/ci.yml` y `release.yml`. Para el entorno de compilación en Windows, Flera referencia la acción `.github/actions/setup-windows-native` fijada por su commit SHA exacto.
+Flera descarga los activos públicos por URL de release, sin token, y verifica el SHA-256 fijado en `apps/gesella/.github/workflows/ci.yml` y `release.yml`. Para el entorno de compilación en Windows, Flera referencia la acción `.github/actions/setup-windows-native` fijada por su commit SHA exacto.
 
 ## Contribución y releases
 
